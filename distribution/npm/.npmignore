@@ -1,4 +1,4 @@
-# MIT-licensed
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Exclude tests, sources, etc.
 tests/
 src/

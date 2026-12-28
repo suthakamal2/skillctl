@@ -1,4 +1,4 @@
-<!-- MIT-licensed -->
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.0 -->
 # skillctl (npm wrapper)
 
 This is a thin wrapper that allows you to install and run the `skillctl` Python package via npm or npx.

@@ -1,4 +1,4 @@
-# MIT-licensed
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Validate the distribution artefacts (Homebrew, npm, Claude Code plugin)."""
 
 from __future__ import annotations

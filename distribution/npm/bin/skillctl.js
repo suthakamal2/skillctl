@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** MIT-licensed */
+/** SPDX-License-Identifier: LicenseRef-MITNC-1.0 */
 const { spawnSync } = require('child_process');
 
 function run() {

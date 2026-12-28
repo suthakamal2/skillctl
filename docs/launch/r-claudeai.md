@@ -15,6 +15,6 @@ It also allows you to group related rules using named bundles and transitive dep
     $ skillctl bundle deploy
     [Markdown content of safe-deploy, docker-control, and branch-management combined, within token budgets]
 
-You can get started by installing it via pip: `pip install skillctl` and then running `skillctl init`. The source is MIT licensed and available at https://github.com/suthakamal2/skillctl. 
+You can get started by installing it via pip: `pip install skillctl` and then running `skillctl init`. The source is available under MITNC-1.0 at https://github.com/suthakamal2/skillctl. 
 
 This is an early access v0.1 release. The core loader and matcher were production-tested, but the SKILL.md interoperability, CLI wrapper, and Claude Code prompt-submit hook installer are brand new. It is not a competitor to Anthropic Skills—it just reads your existing files and adds better triggers and budgets. What is missing right now is broad, battle-tested edge case handling for complex dependency graphs. I would appreciate feedback on the token budgeting and if the CLI fits naturally into your workflow.

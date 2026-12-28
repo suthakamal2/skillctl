@@ -98,4 +98,4 @@ Don't open public issues for security problems. Email instead: see the project r
 
 ## License
 
-By contributing you agree that your contributions are licensed under the project's [MIT license](LICENSE).
+By contributing you agree that your contributions are licensed under the project's [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).

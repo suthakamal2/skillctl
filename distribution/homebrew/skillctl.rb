@@ -1,4 +1,4 @@
-# MIT-licensed
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 class Skillctl < Formula
   include Language::Python::Virtualenv
 
@@ -6,7 +6,7 @@ class Skillctl < Formula
   homepage "https://github.com/suthakamal2/skillctl"
   url "https://files.pythonhosted.org/packages/source/s/skillctl/skillctl-0.1.0.tar.gz"
   sha256 "REPLACE_ME_SHA256"
-  license "MIT"
+  license :cannot_represent
 
   depends_on "python@3.12"
 

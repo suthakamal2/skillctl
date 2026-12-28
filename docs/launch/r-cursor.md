@@ -18,6 +18,6 @@ You can also use skillctl to define named bundles. For instance, a `deploy` bund
     $ skillctl bundle deploy
     [Markdown content of safe-deploy, docker-control, and branch-management combined, within token budgets]
 
-You can try it out by running `pip install skillctl` and pointing it at your rules directory. The project is MIT licensed and available at https://github.com/suthakamal2/skillctl.
+You can try it out by running `pip install skillctl` and pointing it at your rules directory. The project is source-available under MITNC-1.0 and available at https://github.com/suthakamal2/skillctl.
 
 This is a v0.1 early access release extracted from a private codebase. Note that for Cursor specifically, the prompt-submit-hook integration is weaker because Cursor does not expose one directly. However, the CLI remains highly useful for pre-task setup, generating context bundles, and running `skillctl why` to debug rule activation directly in your editor terminal. I would love feedback on how it handles your existing `.mdc` files and whether the token budget enforcement is helpful.

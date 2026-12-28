@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Licence changed from MIT to the MIT + NO CLAUDE License (MITNC-1.0): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
+  Copies already released under MIT stay under MIT.
+
 ## [0.1.0] — 2026-05-17
 
 ### Added

@@ -2,7 +2,7 @@
 name: skillctl
 description: "Resolve rule dependencies and load bundles deterministically into Claude Code's context. Use when the user mentions rules, skills, bundles, or when they want to know why a rule did or didn't trigger."
 ---
-<!-- MIT-licensed -->
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.0 -->
 # skillctl Claude Code Plugin
 
 This plugin wraps the `skillctl` CLI.

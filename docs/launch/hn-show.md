@@ -25,4 +25,4 @@ skillctl is not a competitor or replacement for Anthropic Agent Skills or Cursor
 
 This is v0.1 early access. The core ran as the live rule-loader across five agent harnesses (Claude Code, Codex, Cursor, Gemini CLI, Copilot) in a private codebase for a month before I extracted it — every prompt logged against the loader it replaced. That dogfooding caught a real bug I wouldn't have found otherwise: the hook preferred the new engine even when its index had drifted from canonical, silently under-firing on a fraction of prompts (deploy-safety rules among them) until a freshness guard closed it. The CLI packaging, SKILL.md interoperability, and prompt-submit hook installers are newer, so expect rough edges — please try it, break it, and share your feedback.
 
-Source and instructions: https://github.com/suthakamal2/skillctl (MIT licensed).
+Source and instructions: https://github.com/suthakamal2/skillctl (MITNC-1.0, source-available).

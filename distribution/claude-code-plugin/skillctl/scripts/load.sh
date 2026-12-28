@@ -1,3 +1,3 @@
 #!/bin/bash
-# MIT-licensed
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 skillctl load "$@"

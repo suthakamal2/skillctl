@@ -159,4 +159,4 @@ See [`docs/comparison.md`](docs/comparison.md) for a feature matrix vs. Anthropi
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0): MIT-style terms for everyone except Anthropic, PBC and its affiliates. Source-available, not OSI open source. See [LICENSE](LICENSE).

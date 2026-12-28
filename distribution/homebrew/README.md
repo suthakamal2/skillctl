@@ -1,4 +1,4 @@
-<!-- MIT-licensed -->
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.0 -->
 # skillctl Homebrew Tap
 
 This directory contains the Homebrew formula for installing `skillctl`.

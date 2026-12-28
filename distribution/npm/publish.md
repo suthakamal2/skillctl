@@ -1,4 +1,4 @@
-<!-- MIT-licensed -->
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.0 -->
 # Publishing to npm
 
 To publish the `skillctl` npm wrapper:

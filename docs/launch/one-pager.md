@@ -12,4 +12,4 @@ Anthropic Agent Skills and Cursor Rules have become essential, but their behavio
 
 **Links:**
 - GitHub: https://github.com/suthakamal2/skillctl
-- License: MIT
+- License: MITNC-1.0 (source-available)
